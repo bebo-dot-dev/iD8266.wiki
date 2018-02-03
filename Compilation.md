@@ -1,6 +1,9 @@
 ## Dependencies
 Whichever IDE you choose to build the code, all library dependencies list in [Prerequisites](Prerequisites) will need to be aligned for successful compilation. 
 
+### PlatformIO
+PlatformIO might be the simplest method to get this code built since all dependencies are already pre-declared in this projects' [platformio.ini file](https://github.com/jjssoftware/iD8266/blob/master/platformio.ini#L15). This means that PlatformIO should take care of automatically installing all dependent libraries.
+
 ### Eclipse
 Library dependencies are configured in Eclipse as include directories via the Project Properties -> C/C++ General -> Paths and Symbols dialog
 
