@@ -1,0 +1,7 @@
+[**Home**](https://github.com/jjssoftware/iD8266/wiki)
+
+**Getting Started**
+* [**Prerequisites**](Prerequisites)
+* [**Building the code**](Compilation)
+* [**Firmware Upload**](Upload)
+* [**First logon**](FirstLogon)
