@@ -4,12 +4,16 @@ This firmware has been tested on boards that have the generic ESP-12 module on b
 
 ## Software
 
-This firmware was original developed with Eclipse Neon and the Arduino Eclipse plugin. Building and flashing via the Arduino IDE is also supported.
+This firmware was original developed with Eclipse Neon and the Arduino Eclipse plugin. Building and flashing via PlatformIO and the Arduino IDE are also supported.
 
 ### Building with Eclipse
 
 * [Eclipse](http://www.eclipse.org/downloads/)
 * [Arduino Eclipse Plugin](http://eclipse.baeyens.it/)
+
+### Building with PlatformIO
+
+* [PlatformIO](http://platformio.org/)
 
 ### Building with Arduino
 
@@ -17,7 +21,7 @@ This firmware was original developed with Eclipse Neon and the Arduino Eclipse p
 
 ### Library Dependencies
 
-However you choose to build the code, you will need to align the library dependencies that this code depends on:
+However you choose to build the code, the library dependencies that this code depends on will need to be aligned:
 
 * https://github.com/esp8266/Arduino 
 * https://github.com/jjssoftware/cpp-base32
