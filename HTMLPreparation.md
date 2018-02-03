@@ -1,5 +1,5 @@
 ## Included HTML Resources
-This project includes all of the HTML, CSS and JS resources that form the firmware UI. Under normal circumstances these resources will be flashed to the SPIFFS and are served from the SPIFFS to a users' browser when the firmware is running by the firmware built in web server. 
+This project includes all of the HTML, CSS and JS resources that form the firmware UI. Under normal circumstances these resources will be flashed to the SPIFFS and are served from the SPIFFS to a users' browser when the firmware is running by the built in web server. 
 
 Uncompressed raw HTML, CSS and JS resources [are here](https://github.com/jjssoftware/iD8266/tree/master/data.unminified)
 
