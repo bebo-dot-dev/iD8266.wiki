@@ -3,5 +3,6 @@
 **Getting Started**
 * [**Prerequisites**](Prerequisites)
 * [**Building the code**](Compilation)
+* [**Releases**](Releases)
 * [**Firmware Upload**](Upload)
 * [**First logon**](First%20Logon)
