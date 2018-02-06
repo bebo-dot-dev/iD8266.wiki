@@ -23,6 +23,10 @@ Once 1. and 2. have been performed, all gulpfile dependencies can be satisfied /
 
 `npm install`
 
-Following that, minification of the content in data.unminified -> data can be performed in a single step at the command line with:
+Following that, minification of all content in data.unminified -> data can be performed in a single step at the command line with:
 
 `gulp`
+
+If a reduced set of resulting minified .gz files are required in the data folder, src can be specified on the command line e.g. if all files are to be output **except** for the dns, mqtt and power pages, gulp would be called as follows with --src specified as:
+
+`gulp --src 'data.unminified/*.htm,!data.unminified/dns*,!data.unminified/mqtt*,!data.unminified/power*'`
