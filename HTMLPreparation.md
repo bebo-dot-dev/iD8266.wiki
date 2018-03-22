@@ -1,9 +1,9 @@
 ## Included HTML Resources
 This project includes all of the HTML, CSS and JS resources that form the firmware UI. Under normal circumstances these resources will be flashed to the SPIFFS and are served from the SPIFFS to a users' browser when the firmware is running by the built in web server. 
 
-Uncompressed raw HTML, CSS and JS resources [are here](https://github.com/jjssoftware/iD8266/tree/master/src/data.unminified)
+Uncompressed raw HTML, CSS and JS resources [are here](https://github.com/jjssoftware/iD8266/tree/master/data.unminified)
 
-Minified inlined HTML, CSS and JS resources [are here](https://github.com/jjssoftware/iD8266/tree/master/src/data)
+Minified inlined HTML, CSS and JS resources [are here](https://github.com/jjssoftware/iD8266/tree/master/data)
 
 ## Gulp and NodeJS
 This project ships with a gulp file that was originally published and developed by Xose Pérez here: 
@@ -12,7 +12,7 @@ http://tinkerman.cat/optimizing-files-for-spiffs-with-gulp/
 
 The gulp file included with this project is here:
 
-https://github.com/jjssoftware/iD8266/blob/master/src/gulpfile.js
+https://github.com/jjssoftware/iD8266/blob/master/gulpfile.js
 
 This gulp file performs the task of minification, gzipping and inlining of CSS and JS directly into the minified HTML files in preparation for flashing these HTML resources to the SPIFFS on a device. Prerequisites for the gulp process are:
 
