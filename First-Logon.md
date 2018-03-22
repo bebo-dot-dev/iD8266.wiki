@@ -1,7 +1,7 @@
 ## Defaults
 The default password for both the AP and for web login upon initial login is `password1234`
 
-https://github.com/jjssoftware/iD8266/blob/master/flashAppData.h#L21
+https://github.com/jjssoftware/iD8266/blob/master/src/flashAppData.h#L21
 
 <img alt="Logon" src="https://github.com/jjssoftware/iD8266/blob/master/screenshots/Screenshot_20180131-234517.png" width="250" align="right" />
 
