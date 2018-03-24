@@ -4,6 +4,7 @@
 So far this firmware has been tested with the following boards with a 4M/3M SPIFFS arrangement:
 * ESP-12E
 * ESP-12F
+* Wemos D1 mini
 
 ## Features
 * Everything is or should be configurable via the web UI
